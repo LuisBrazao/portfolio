@@ -1,26 +1,23 @@
-// All site content lives here. Edit this file to update the portfolio:
-// the components just render whatever is in these objects and arrays.
-
 const base = import.meta.env.BASE_URL // '/portfolio/' — keeps /public paths working on GitHub Pages
 
 export const profile = {
-  name: 'Your Name',
-  initials: 'YN',
-  role: 'Software Engineer',
+  name: 'Luís Brazão',
+  initials: 'LB',
+  role: 'Frontend Developer/Mobile Developer',
   tagline: 'I build clean, fast and accessible web experiences.',
-  location: 'City, Country',
+  location: 'Lisbon, Portugal',
   photo: `${base}profile.jpg`, // put the image in /public
   resume: `${base}resume.pdf`, // put the PDF in /public
-  email: 'you@example.com',
+  email: 'luis.brazao@eureekka.com',
   bio: [
-    'A short paragraph about who you are, what you do and what you care about.',
-    'A second paragraph about your background, interests or what you are looking for next.',
+    "I'm a frontend and mobile developer based in Lisbon, building web and mobile apps with React and JavaScript. I care about interfaces that feel clean, fast and easy to use, and about code that stays easy to change.",
+    "I hold a Bachelor's degree in Information Technology and a postgraduate degree in Game Design from IADE – Creative University. I got into web development through Ironhack's full-time bootcamp in Lisbon, where I later helped mentor new students. I also have a background in game development with Unity and C#, which still shapes how I think about interaction. I work in English, Portuguese and Spanish.",
   ],
 }
 
 export const socials = [
-  { label: 'GitHub', href: 'https://github.com/your-username', icon: 'github' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/your-username', icon: 'linkedin' },
+  { label: 'GitHub', href: 'https://github.com/LuisBrazao', icon: 'github' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/luis-brazao/', icon: 'linkedin' },
   { label: 'Email', href: `mailto:${profile.email}`, icon: 'email' },
 ]
 
@@ -34,8 +31,8 @@ export const navLinks = [
 export const skills = [
   { category: 'Languages', items: ['JavaScript', 'HTML', 'CSS', 'SQL'] },
   { category: 'Frontend', items: ['React', 'Tailwind CSS', 'shadcn/ui', 'Vite'] },
-  { category: 'Backend', items: ['Node.js', 'Express', 'PostgreSQL'] },
-  { category: 'Tools', items: ['Git', 'GitHub Actions', 'Figma'] },
+  { category: 'Backend', items: ['Node.js', 'Express', 'MongoDB'] },
+  { category: 'Tools', items: ['Git', 'GitHub Actions'] },
 ]
 
 export const projects = [
@@ -67,18 +64,23 @@ export const projects = [
 
 export const experience = [
   {
-    role: 'Software Engineer',
-    company: 'Company A',
-    period: '2023 – Present',
+    role: 'Frontend & Mobile Developer',
+    company: 'Wisify',
+    period: '2023 – September 2026', 
     highlights: [
-      'An achievement, ideally with a measurable result.',
-      'Another responsibility or win.',
+      'Build and maintain frontend and mobile features with React, React Native and JavaScript.',
+      'Turn designs into responsive, accessible interfaces in collaboration with backend teammates.',
+      'Improve performance and code quality across the app through refactoring and code reviews.',
     ],
   },
   {
-    role: 'Junior Developer',
-    company: 'Company B',
-    period: '2021 – 2023',
-    highlights: ['An achievement, ideally with a measurable result.'],
+    role: 'Teaching Assistant, Web Development',
+    company: 'Ironhack',
+    period: 'January 2021 – May 2021',
+    highlights: [
+      'Supported students in the full-time web development bootcamp through JavaScript, React and Node.js.',
+      'Mentored students through their projects: planning features, reviewing code and debugging together.',
+      'Ran code reviews and one-to-one sessions to help students grow from beginners to job-ready developers.',
+    ],
   },
 ]
