@@ -126,5 +126,10 @@
     }
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
+    color-scheme: light;
+    }
+  html.dark {
+    color-scheme: dark; /* dark native scrollbars and form controls */
     }
 }
