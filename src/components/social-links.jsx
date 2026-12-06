@@ -1,6 +1,7 @@
 import { Mail } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { socials } from '@/data/portfolio'
+import { useLanguage } from '@/hooks/use-language'
 
 // Lucide dropped brand logos, so GitHub/LinkedIn are inline SVGs (Simple Icons paths).
 export function GithubIcon(props) {
@@ -22,9 +23,12 @@ export function LinkedinIcon(props) {
 const icons = { github: GithubIcon, linkedin: LinkedinIcon, email: Mail }
 
 export function SocialLinks({ className = 'flex items-center gap-1' }) {
+  const { t } = useLanguage()
+
   return (
     <div className={className}>
-      {socials.map(({ label, href, icon }) => {
+      {socials.map(({ label: rawLabel, href, icon }) => {
+        const label = t(rawLabel)
         const Icon = icons[icon]
         const external = href.startsWith('http')
         return (
